@@ -3,6 +3,66 @@
 <style>
 :root{--bg:#fff8fa;--paper:#fff;--pink:#d98da7;--pink2:#f6dce5;--pink3:#fbeef2;--rose:#9f536f;--ink:#46343c;--muted:#987f89;--line:#f0dfe5;--green:#367c61;--red:#b34e63;--shadow:0 12px 35px #8e526414}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}.layout{display:grid;grid-template-columns:250px 1fr;min-height:100vh}.side{background:#fff;border-right:1px solid var(--line);padding:25px 17px;position:sticky;top:0;height:100vh}.brand{display:flex;gap:12px;align-items:center;padding:0 8px 26px}.logo{height:43px;width:43px;border-radius:15px;background:var(--pink2);color:var(--rose);display:grid;place-items:center;font-weight:900}.brand b{display:block}.brand small{color:var(--muted)}.navlabel{font-size:10px;color:#b59ba5;letter-spacing:.13em;font-weight:800;margin:18px 10px 8px}.nav button{width:100%;border:0;background:transparent;padding:11px 12px;border-radius:12px;text-align:left;color:#806b75;cursor:pointer;font:inherit;margin:2px 0}.nav button:hover,.nav button.active{background:var(--pink3);color:var(--rose);font-weight:700}.nav button span{display:inline-block;width:25px}.sidefoot{position:absolute;bottom:20px;left:25px;right:25px;color:#b59ba5;font-size:11px}.main{max-width:1450px;width:100%;margin:auto;padding:32px clamp(18px,4vw,55px) 80px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px;color:var(--muted);font-size:13px}.top .chip{background:#fff;border:1px solid var(--line);border-radius:99px;padding:7px 12px;margin-left:6px}.hero{background:linear-gradient(120deg,#f3d7e1,#f9e9ee 70%,#f7e1e8);border:1px solid #efd2dc;border-radius:25px;padding:34px;display:grid;grid-template-columns:1.4fr .6fr;gap:18px;align-items:center;box-shadow:var(--shadow)}.eyebrow{color:var(--rose);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:11px}.hero h1{font-size:clamp(29px,4vw,44px);line-height:1.1;letter-spacing:-1px;margin:12px 0;color:#593c49}.hero p{color:#795c68;max-width:650px}.heroNum{text-align:center}.heroNum b{font-size:58px;line-height:1;color:var(--rose);display:block}.heroNum span{font-size:12px;color:#886c78}.btn{border:0;border-radius:12px;padding:11px 16px;background:var(--rose);color:white;font-weight:750;cursor:pointer;font:inherit;font-size:13px}.btn:hover{filter:brightness(.96);transform:translateY(-1px)}.btn.soft{background:var(--pink3);color:var(--rose)}.btn.white{background:#fff;color:var(--rose);border:1px solid var(--line)}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}.sectionhead{display:flex;justify-content:space-between;align-items:end;margin:30px 0 14px;gap:15px}.sectionhead h2{margin:0;font-size:20px}.sectionhead p{margin:4px 0 0;color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:19px;box-shadow:0 3px 12px #9d6c7a08}.action{cursor:pointer;transition:.18s}.action:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#e4b9c9}.action h3{margin:8px 0 5px;font-size:16px}.action p{margin:0;color:var(--muted);font-size:12px}.symbol{height:40px;width:40px;border-radius:13px;background:var(--pink3);display:grid;place-items:center;color:var(--rose);font-size:19px}.pagehead{display:flex;justify-content:space-between;gap:18px;align-items:start;margin-bottom:22px}.pagehead h1{font-size:29px;letter-spacing:-.7px;margin:2px 0 5px}.pagehead p{margin:0;color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}.stat b{font-size:27px;display:block;color:var(--rose)}.stat span{font-size:11px;color:var(--muted)}.bar{height:7px;border-radius:9px;background:#f5e9ed;overflow:hidden;margin-top:10px}.bar i{display:block;height:100%;background:var(--pink);border-radius:9px}.tools{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:15px}.field{border:1px solid var(--line);border-radius:11px;padding:10px 12px;background:white;color:var(--ink);font:inherit;font-size:13px}.qitem{display:flex;justify-content:space-between;gap:15px;align-items:center;margin:8px 0;padding:14px 16px}.qitem p{margin:0;font-size:13px}.tag{white-space:nowrap;border-radius:99px;background:var(--pink3);color:var(--rose);padding:4px 9px;font-size:10px}.quiz{max-width:820px;margin:0 auto}.quizmeta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-bottom:12px}.quiz h2{font-size:22px;line-height:1.4;margin:8px 0 20px}.answers{display:grid;gap:9px}.answer{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:14px 15px;background:#fff;cursor:pointer;text-align:left;color:var(--ink);font:inherit;width:100%}.answer:hover{border-color:#d6a5b8}.answer.selected{background:#fff0f4;border-color:var(--pink)}.answer input{accent-color:var(--rose);margin-top:5px}.answer.correct{background:#edf7f1;border-color:#a9d2bc}.answer.incorrect{background:#fff0f1;border-color:#e5aab5}.hint{font-size:12px;color:var(--muted);margin:12px 0}.feedback{padding:14px 16px;border-radius:13px;margin-top:15px;font-size:13px}.feedback.good{background:#edf7f1;color:#28644a}.feedback.bad{background:#fff0f1;color:#934255}.quizactions{display:flex;justify-content:space-between;gap:10px;margin-top:20px}.progress{height:6px;background:#f1e4e9;border-radius:9px;margin:12px 0 20px;overflow:hidden}.progress i{display:block;height:100%;background:var(--pink)}.result{text-align:center;padding:34px}.result strong{font-size:55px;color:var(--rose);display:block}.lessonrow{display:flex;align-items:center;justify-content:space-between;gap:12px}.muted{color:var(--muted)}.empty{text-align:center;padding:35px;color:var(--muted)}.mobile{display:none}
 @media(max-width:950px){.grid{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr}.heroNum{text-align:left}}@media(max-width:680px){.layout{display:block}.side{display:none}.main{padding:18px 14px 90px}.mobile{display:flex;position:fixed;bottom:0;left:0;right:0;background:white;border-top:1px solid var(--line);z-index:5;justify-content:space-around;padding:8px 3px}.mobile button{border:0;background:none;color:#806b75;font-size:10px;display:grid;gap:2px;justify-items:center}.mobile span{font-size:17px}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.hero{padding:24px}.pagehead{display:block}.pagehead .btn{margin-top:12px}.top .chip{display:none}.qitem{align-items:flex-start}.quiz h2{font-size:19px}}
+
+/* Mobile-first refinements */
+html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+body{min-width:320px;overflow-x:hidden}
+button,input,select,textarea{font:inherit}
+@media(max-width:680px){
+  .main{width:100%;max-width:100%;min-width:0;padding:14px 12px calc(88px + env(safe-area-inset-bottom))}
+  .top{font-size:11px;margin-bottom:16px;gap:8px;align-items:flex-start}
+  .top>span{min-width:0}
+  .hero{padding:20px 17px;border-radius:18px;gap:10px}
+  .hero h1{font-size:clamp(25px,7vw,34px);overflow-wrap:anywhere}
+  .hero p{font-size:14px}
+  .heroNum b{font-size:44px}
+  .sectionhead{align-items:flex-start;flex-direction:column;margin:23px 0 12px}
+  .sectionhead h2{font-size:18px}
+  .grid{grid-template-columns:minmax(0,1fr);gap:10px}
+  .card{min-width:0;padding:16px;border-radius:15px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .stat{min-width:0;padding:13px}
+  .stat b{font-size:24px}
+  .pagehead{gap:10px}
+  .pagehead h1{font-size:24px;line-height:1.25;overflow-wrap:anywhere}
+  .pagehead p{font-size:13px}
+  .pagehead .btn{width:100%;min-height:44px}
+  .tools{gap:8px}
+  .tools .field{min-width:0;max-width:100%;flex:1 1 100%;min-height:44px}
+  .qitem{padding:12px;gap:8px;flex-direction:column}
+  .qitem p{font-size:14px;overflow-wrap:anywhere}
+  .tag{white-space:normal}
+  .quiz{width:100%;max-width:100%;min-width:0}
+  .quizmeta{gap:10px;flex-wrap:wrap;font-size:11px}
+  .quiz h2{font-size:clamp(18px,5.3vw,22px);line-height:1.38;margin:8px 0 16px;overflow-wrap:anywhere}
+  .answers{gap:10px}
+  .answer{padding:14px 12px;gap:10px;min-height:50px;font-size:15px;line-height:1.45;overflow-wrap:anywhere;word-break:normal}
+  .answer input{width:19px;height:19px;flex:0 0 19px;margin-top:2px}
+  .hint{font-size:12px;line-height:1.45}
+  .feedback{font-size:13px;overflow-wrap:anywhere}
+  .quizactions{gap:8px;flex-wrap:wrap}
+  .quizactions .btn{min-height:46px;flex:1 1 auto}
+  .btn{min-height:44px;padding:11px 14px}
+  .mobile{padding:7px 2px calc(7px + env(safe-area-inset-bottom));min-height:60px}
+  .mobile button{flex:1;min-width:0;min-height:48px;font-size:10px;line-height:1.2;touch-action:manipulation}
+  .mobile button span{font-size:19px;line-height:1.1}
+  .progress{height:8px}
+  .result{padding:22px 12px}
+  .result strong{font-size:44px}
+  .lessonrow{align-items:flex-start;flex-wrap:wrap}
+  table{display:block;max-width:100%;overflow-x:auto}
+}
+@media(max-width:380px){
+  .main{padding-left:10px;padding-right:10px}
+  .hero{padding:17px 14px}
+  .card{padding:14px}
+  .quiz h2{font-size:18px}
+  .mobile button{font-size:9px}
+}
+@media(hover:none){
+  .action:hover,.btn:hover{transform:none}
+  .answer,.btn,.mobile button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+}
 </style></head><body><div class="layout"><aside class="side"><div class="brand"><div class="logo">ОЦГ</div><div><b>Цифровая грамотность</b><small>тренажёр</small></div></div><div class="navlabel">ОБУЧЕНИЕ</div><nav class="nav"><button data-page="home" class="active"><span>⌂</span>Главная</button><button data-page="topics"><span>▤</span>Разделы и тесты</button><button data-page="cards"><span>▣</span>Карточки-тесты</button><button data-page="practice"><span>✧</span>Тренировка</button><button data-page="bank"><span>☷</span>Общий банк вопросов</button></nav><div class="navlabel">ПРОВЕРКА ЗНАНИЙ</div><nav class="nav"><button data-page="exam"><span>◷</span>Экзамен · 30 минут</button><button data-page="mistakes"><span>↻</span>Работа над ошибками</button><button data-page="stats"><span>▥</span>Мой прогресс</button></nav><div class="sidefoot">Вопросы из исходного файла ОЦГ.docx.<br>Прогресс сохраняется в этом браузере.</div></aside><main class="main"><div class="top"><span id="crumb">Мой курс / Главная</span><span><span class="chip">9 разделов</span><span class="chip">40 вопросов · 30 минут</span></span></div><div id="view"></div></main></div><nav class="mobile"><button data-page="home"><span>⌂</span>Главная</button><button data-page="topics"><span>▤</span>Темы</button><button data-page="practice"><span>▣</span>Тест</button><button data-page="exam"><span>◷</span>Экзамен</button><button data-page="stats"><span>▥</span>Прогресс</button></nav>
 <script>
 const DATA=[
