@@ -63,7 +63,7 @@ button,input,select,textarea{font:inherit}
   .action:hover,.btn:hover{transform:none}
   .answer,.btn,.mobile button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 }
-</style></head><body><div class="layout"><aside class="side"><div class="brand"><div class="logo">ОЦГ</div><div><b>Цифровая грамотность</b><small>тренажёр</small></div></div><div class="navlabel">ОБУЧЕНИЕ</div><nav class="nav"><button data-page="home" class="active"><span>⌂</span>Главная</button><button data-page="topics"><span>▤</span>Разделы и тесты</button><button data-page="cards"><span>▣</span>Карточки-тесты</button><button data-page="practice"><span>✧</span>Тренировка</button><button data-page="bank"><span>☷</span>Общий банк вопросов</button></nav><div class="navlabel">ПРОВЕРКА ЗНАНИЙ</div><nav class="nav"><button data-page="exam"><span>◷</span>Экзамен · 30 минут</button><button data-page="mistakes"><span>↻</span>Работа над ошибками</button><button data-page="stats"><span>▥</span>Мой прогресс</button></nav><div class="sidefoot">Вопросы из исходного файла ОЦГ.docx.<br>Прогресс сохраняется в этом браузере.</div></aside><main class="main"><div class="top"><span id="crumb">Мой курс / Главная</span><span><span class="chip">9 разделов</span><span class="chip">40 вопросов · 30 минут</span></span></div><div id="view"></div></main></div><nav class="mobile"><button data-page="home"><span>⌂</span>Главная</button><button data-page="topics"><span>▤</span>Темы</button><button data-page="practice"><span>▣</span>Тест</button><button data-page="exam"><span>◷</span>Экзамен</button><button data-page="stats"><span>▥</span>Прогресс</button></nav>
+.fill-wrap{margin:18px 0}.fill-input{width:100%;min-height:54px;padding:14px 16px;font-size:17px;border:1px solid var(--line);border-radius:13px;background:#fff;color:var(--ink)}.fill-input:focus{outline:2px solid var(--pink);border-color:var(--pink)}.fill-input:disabled{background:#f8f2f4}</style></head><body><div class="layout"><aside class="side"><div class="brand"><div class="logo">ОЦГ</div><div><b>Цифровая грамотность</b><small>тренажёр</small></div></div><div class="navlabel">ОБУЧЕНИЕ</div><nav class="nav"><button data-page="home" class="active"><span>⌂</span>Главная</button><button data-page="topics"><span>▤</span>Разделы и тесты</button><button data-page="cards"><span>▣</span>Карточки-тесты</button><button data-page="practice"><span>✧</span>Тренировка</button><button data-page="bank"><span>☷</span>Общий банк вопросов</button></nav><div class="navlabel">ПРОВЕРКА ЗНАНИЙ</div><nav class="nav"><button data-page="exam"><span>◷</span>Экзамен · 30 минут</button><button data-page="mistakes"><span>↻</span>Работа над ошибками</button><button data-page="stats"><span>▥</span>Мой прогресс</button></nav><div class="sidefoot">Вопросы из исходного файла ОЦГ.docx.<br>Прогресс сохраняется в этом браузере.</div></aside><main class="main"><div class="top"><span id="crumb">Мой курс / Главная</span><span><span class="chip">9 разделов</span><span class="chip">40 вопросов · 30 минут</span></span></div><div id="view"></div></main></div><nav class="mobile"><button data-page="home"><span>⌂</span>Главная</button><button data-page="topics"><span>▤</span>Темы</button><button data-page="practice"><span>▣</span>Тест</button><button data-page="exam"><span>◷</span>Экзамен</button><button data-page="stats"><span>▥</span>Прогресс</button></nav>
 <script>
 const DATA=[
   {
@@ -3687,10 +3687,11 @@ const DATA=[
         "type": "single"
       },
       {
-        "q": "Напишите пропущенное(-ые) слово(-а). Одна из популярных функций облачных сервисов – автоматическая выгрузка фотографий и видеозаписей непосредственно с мобильных устройств в специальном ... , установленном на устройстве. ✅ приложении",
+        "q": "Напишите пропущенное(-ые) слово(-а). Одна из популярных функций облачных сервисов – автоматическая выгрузка фотографий и видеозаписей непосредственно с мобильных устройств в специальном ... , установленном на устройстве.",
         "options": [],
         "source": "Из файла ОЦГ.docx",
-        "type": "single"
+        "type": "fill",
+        "answer": "приложении"
       },
       {
         "q": "Можно одновременно изменять один и тот же файл несколькими пользователями в рамках совместного доступа. a Неверно ✅ b Верно",
@@ -3705,10 +3706,11 @@ const DATA=[
         "type": "single"
       },
       {
-        "q": "Напишите пропущенное(-ые) слово(-а). Один из недостатков облачных хранилищ состоит в возможной угрозе ... данных вследствие хакерской атаки. ✅ кражи",
+        "q": "Напишите пропущенное(-ые) слово(-а). Один из недостатков облачных хранилищ состоит в возможной угрозе ... данных вследствие хакерской атаки.",
         "options": [],
         "source": "Из файла ОЦГ.docx",
-        "type": "single"
+        "type": "fill",
+        "answer": "кражи"
       },
       {
         "q": "Какой сервис позволит организовать совместную работу команды разработчиков? a Облако Mail.ru b Яндекс 360 c VK WorkDisk ✅ d GitLab",
@@ -3723,10 +3725,11 @@ const DATA=[
         "type": "single"
       },
       {
-        "q": "Напишите пропущенное(-ые) слово(-а). Большинство облачных сервисов имеют встроенную защиту от вредоносных программ путём проверки файлов специальными ... , обеспечивающими безопасность данных. ✅ антивирусами",
+        "q": "Напишите пропущенное(-ые) слово(-а). Большинство облачных сервисов имеют встроенную защиту от вредоносных программ путём проверки файлов специальными ... , обеспечивающими безопасность данных.",
         "options": [],
         "source": "Из файла ОЦГ.docx",
-        "type": "single"
+        "type": "fill",
+        "answer": "антивирусами"
       },
       {
         "q": "Безопасность данных в облачных хранилищах обеспечивается исключительно сторонними антивирусными системами. ✅ a Неверно b Верно",
@@ -3735,10 +3738,11 @@ const DATA=[
         "type": "single"
       },
       {
-        "q": "Напишите пропущенное(-ые) слово(-а). Преимуществом облачных хранилищ является экономия места на физических носителях, позволяя освободить дополнительное пространство на ... ✅ жёстком диске",
+        "q": "Напишите пропущенное(-ые) слово(-а). Преимуществом облачных хранилищ является экономия места на физических носителях, позволяя освободить дополнительное пространство на ...",
         "options": [],
         "source": "Из файла ОЦГ.docx",
-        "type": "single"
+        "type": "fill",
+        "answer": "жёстком диске"
       },
       {
         "q": "Что общего между платформами Miro и Figma? ✅ 1 Обе платформы подходят для совместной работы команд 2 Ничего, это совершенно разные платформы",
@@ -3837,10 +3841,11 @@ const DATA=[
         "type": "single"
       },
       {
-        "q": "Напишите пропущенное(-ые) слово(-а). Основная цель облачных хранилищ заключается в обеспечении удалённого (или дистанционного) доступа к данным вне зависимости от ... пользователя. ✅ местоположения (если не примет, вариант — устройства)",
+        "q": "Напишите пропущенное(-ые) слово(-а). Основная цель облачных хранилищ заключается в обеспечении удалённого (или дистанционного) доступа к данным вне зависимости от ... пользователя.",
         "options": [],
         "source": "Из файла ОЦГ.docx",
-        "type": "single"
+        "type": "fill",
+        "answer": "местоположения (если не примет, вариант — устройства)"
       },
       {
         "q": "Какие две причины привели к возникновению облачных хранилищ? (множественный выбор) a Увеличение количества вирусов и снижение производительности компьютеров ✅ b Рост числа смартфонов и улучшение качества связи c Конкуренция среди почтовых служб и рост популярности веб-приложений ✅ d Развитие социальных сетей и увеличение объемов трафика",
@@ -3849,10 +3854,11 @@ const DATA=[
         "type": "single"
       },
       {
-        "q": "Напишите пропущенное(-ые) слово(-а). Современные облачные сервисы позволяют легко организовать ... работу с документами благодаря созданию общих ссылок и разрешений на редактирование. ✅ совместную",
+        "q": "Напишите пропущенное(-ые) слово(-а). Современные облачные сервисы позволяют легко организовать ... работу с документами благодаря созданию общих ссылок и разрешений на редактирование.",
         "options": [],
         "source": "Из файла ОЦГ.docx",
-        "type": "single"
+        "type": "fill",
+        "answer": "совместную"
       },
       {
         "q": "Чем отличаются облачные хранилища от традиционных методов хранения данных? a В облачном хранилище данные защищены паролем b Возможность просмотра истории правок файлов ✅ c Физическое расположение серверов скрыто от пользователя d Автоматическое обновление программного обеспечения",
@@ -4225,7 +4231,7 @@ const DATA=[
       }
     ]
   }
-];
+]
 // Исправление старых записей: часть вопросов была сохранена одной строкой,
 // а варианты ответов остались внутри текста вопроса.
 function normalizeLegacyQuestions(){
@@ -4283,10 +4289,12 @@ function fillBank(){let q=$('#search')?.value.toLowerCase()||'',f=$('#filter')?.
 function examStart(){return `${pageHead('Экзаменационный вариант','Формат тренировки: 40 случайных вопросов, 30 минут. Итог будет показан после завершения.')}<div class="card" style="max-width:680px"><div class="eyebrow">ЭКЗАМЕН</div><h2>Проверь готовность</h2><p class="muted">Варианты ответов и сами вопросы перемешиваются. Для заданий с несколькими правильными ответами необходимо выбрать весь правильный набор — без пропусков и лишних вариантов.</p><div class="stats"><div class="stat"><b>40</b><span>вопросов</span></div><div class="stat"><b>30</b><span>минут</span></div><div class="stat"><b>9</b><span>разделов</span></div><div class="stat"><b>1</b><span>попытка</span></div></div><button class="btn" style="margin-top:22px" data-action="start-exam">Начать экзамен</button></div>`}
 function mistakes(){let arr=questions.filter(q=>saved[q.id]?.wrong>0);return `${pageHead('Работа над ошибками','Здесь собраны вопросы, на которые хотя бы раз был дан неправильный ответ.')}<div class="card"><p><b>${arr.length}</b> вопросов требуют повторения.</p>${arr.length?`<button class="btn" data-action="start-mistakes">Повторить ошибки</button>`:'<p class="muted">Пока ошибок нет — так держать!</p>'}</div>`}
 function progress(){let s=stats(),by=DATA.map((sec,i)=>{let qs=sec.questions.map((q,j)=>saved[`${i}-${j}`]).filter(x=>x?.correct>0);let all=sec.questions.map((q,j)=>saved[`${i}-${j}`]).filter(Boolean);return {name:sec.name,done:qs.length,correct:all.reduce((a,x)=>a+x.correct,0),wrong:all.reduce((a,x)=>a+x.wrong,0)}});return `${pageHead('Мой прогресс','Результаты сохраняются автоматически в этом браузере.')}<div class="stats"><div class="card stat"><b>${s.done}</b><span>Вопросов решено правильно</span></div><div class="card stat"><b>${s.good}</b><span>Правильных ответов</span></div><div class="card stat"><b>${s.bad}</b><span>Неправильных ответов</span></div><div class="card stat"><b>${s.pct}%</b><span>Охват банка</span></div></div><div class="sectionhead"><div><h2>По разделам</h2><p>Сколько разных вопросов решено правильно хотя бы один раз</p></div></div>${by.map((x,i)=>`<div class="card" style="margin:9px 0"><div class="lessonrow"><b>${i+1}. ${esc(x.name)}</b><span class="muted">${x.done}/${DATA[i].questions.length}</span></div><div class="bar"><i style="width:${x.done/DATA[i].questions.length*100}%"></i></div><p class="muted" style="font-size:11px;margin:8px 0 0">Верно: ${x.correct} · Ошибок: ${x.wrong}</p></div>`).join('')}<button class="btn soft" data-action="reset-progress" style="margin-top:16px">Сбросить весь прогресс</button>`}
-function start(mode,arr){clearInterval(examTimer);session={mode,items:shuffle(arr).map(q=>({...q,opts:shuffle(q.options.map((o,i)=>({...o,key:i}))),chosen:[],checked:false,ok:false})),index:0,score:0,finished:false,seconds:mode==='exam'?1800:null};showQuestion();if(mode==='exam')examTimer=setInterval(()=>{if(!session||session.finished)return;session.seconds--;let t=$('#timer');if(t)t.textContent=fmt(session.seconds);if(session.seconds<=0)finish();},1000)}
+function start(mode,arr){clearInterval(examTimer);session={mode,items:shuffle(arr).map(q=>({...q,opts:shuffle(q.options.map((o,i)=>({...o,key:i}))),chosen:[],fillValue:'',checked:false,ok:false})),index:0,score:0,finished:false,seconds:mode==='exam'?1800:null};showQuestion();if(mode==='exam')examTimer=setInterval(()=>{if(!session||session.finished)return;session.seconds--;let t=$('#timer');if(t)t.textContent=fmt(session.seconds);if(session.seconds<=0)finish();},1000)}
 function fmt(n){return `${String(Math.floor(n/60)).padStart(2,'0')}:${String(n%60).padStart(2,'0')}`}
-function showQuestion(){let x=session.items[session.index],multiple=x.type==='multiple'||x.options.filter(o=>o.correct).length>1;let p=Math.round(session.index/session.items.length*100);$('#view').innerHTML=`<div class="quiz"><div class="quizmeta"><span>${session.mode==='exam'?'ЭКЗАМЕН':session.mode==='topic'?'ТЕСТ ПО РАЗДЕЛУ':'ТРЕНИРОВКА'} · ${session.index+1} / ${session.items.length}</span>${session.mode==='exam'?`<b id="timer" class="timer">${fmt(session.seconds)}</b>`:`<span>${esc(x.section)}</span>`}</div><div class="progress"><i style="width:${p}%"></i></div><div class="card"><div class="eyebrow">${multiple?'МНОЖЕСТВЕННЫЙ ВЫБОР':'ОДИН ПРАВИЛЬНЫЙ ОТВЕТ'}</div><h2>${esc(x.q)}</h2><div class="answers">${x.opts.map((o,i)=>`<label class="answer ${x.chosen.includes(o.key)?'selected':''} ${x.checked&&o.correct?'correct':''} ${x.checked&&x.chosen.includes(o.key)&&!o.correct?'incorrect':''}"><input type="${multiple?'checkbox':'radio'}" name="ans" value="${o.key}" ${x.chosen.includes(o.key)?'checked':''} ${x.checked?'disabled':''}><span>${esc(o.text)}</span></label>`).join('')}</div>${!x.checked?`<p class="hint">${multiple?'Можно выбрать несколько вариантов.':'Выбери один вариант. После выбора ответ проверится автоматически.'}</p>`:`<div class="feedback ${x.ok?'good':'bad'}"><b>${x.ok?'Верно! Отличная работа.':'Пока неверно.'}</b><br>${x.ok?'Ответ засчитан.':'Правильный ответ: '+x.opts.filter(o=>o.correct).map(o=>esc(o.text)).join('; ')}</div>`}<div class="quizactions">${session.index>0?'<button class="btn white" data-action="prev">← Назад</button>':'<button class="btn white" data-action="quit">Выйти</button>'}${!x.checked?(multiple?'<button class="btn" data-action="check">Проверить ответ</button>':''):`<button class="btn" data-action="next">${session.index===session.items.length-1?'Завершить':'Следующий вопрос →'}</button>`}</div></div></div>`;document.querySelectorAll('.answer input').forEach(inp=>inp.addEventListener('change',()=>{let x=session.items[session.index],key=+inp.value,multi=x.type==='multiple'||x.options.filter(o=>o.correct).length>1;if(multi){x.chosen=inp.checked?[...x.chosen,key]:x.chosen.filter(k=>k!==key)}else{x.chosen=[key]}if(!multi){check()}else{showQuestion()}}));}
-function check(){let x=session.items[session.index];if(!x.chosen.length){alert('Сначала выбери ответ.');return}let correct=x.opts.filter(o=>o.correct).map(o=>o.key).sort((a,b)=>a-b),chosen=[...x.chosen].sort((a,b)=>a-b);x.ok=correct.length===chosen.length&&correct.every((v,i)=>v===chosen[i]);x.checked=true;record(x,x.ok,x.chosen);if(x.ok)session.score++;showQuestion()}
+function normalizeFill(v){return String(v||'').toLocaleLowerCase('ru').replace(/ё/g,'е').replace(/[.,!?;:«»"'()]/g,' ').replace(/\s+/g,' ').trim()}
+function fillAnswers(q){let a=String(q.answer||'');let m=a.match(/^(.*?)\s*\((?:если не примет|допустимый вариант|вариант)\s*(?:—|-|:)\s*(?:вариант\s*(?:—|-|:)\s*)?(.+?)\)$/i);return m?[m[1].trim(),m[2].trim()]:a.split(/\s*\|\s*/).map(x=>x.trim()).filter(Boolean)}
+function showQuestion(){let x=session.items[session.index],multiple=x.type==='multiple'||x.options.filter(o=>o.correct).length>1;let p=Math.round(session.index/session.items.length*100);if(x.type==='fill'){let p=Math.round(session.index/session.items.length*100);$('#view').innerHTML='<div class="quiz"><div class="quizmeta"><span>'+(session.mode==='exam'?'ЭКЗАМЕН':session.mode==='topic'?'ТЕСТ ПО РАЗДЕЛУ':'ТРЕНИРОВКА')+' · '+(session.index+1)+' / '+session.items.length+'</span>'+(session.mode==='exam'?'<b id="timer" class="timer">'+fmt(session.seconds)+'</b>':'<span>'+esc(x.section)+'</span>')+'</div><div class="progress"><i style="width:'+p+'%"></i></div><div class="card"><div class="eyebrow">ВВЕДИТЕ ПРОПУЩЕННОЕ СЛОВО</div><h2>'+esc(x.q)+'</h2><div class="fill-wrap"><input class="field fill-input" id="fill-answer" type="text" autocomplete="off" placeholder="Введите пропущенное слово" value="'+esc(x.fillValue||'')+'" '+(x.checked?'disabled':'')+'></div>'+(!x.checked?'<p class="hint">Впиши ответ и нажми «Проверить ответ». Можно также нажать Enter.</p>':'<div class="feedback '+(x.ok?'good':'bad')+'"><b>'+(x.ok?'Верно! Отличная работа.':'Пока неверно.')+'</b><br>'+(x.ok?'Ответ засчитан.':'Правильный ответ: '+esc(fillAnswers(x).join(' / ')))+'</div>')+'<div class="quizactions">'+(session.index>0?'<button class="btn white" data-action="prev">← Назад</button>':'<button class="btn white" data-action="quit">Выйти</button>')+(!x.checked?'<button class="btn" data-action="check">Проверить ответ</button>':'<button class="btn" data-action="next">'+(session.index===session.items.length-1?'Завершить':'Следующий вопрос →')+'</button>')+'</div></div></div>';let fi=$('#fill-answer');if(fi){fi.addEventListener('input',()=>x.fillValue=fi.value);fi.addEventListener('keydown',e=>{if(e.key==='Enter'&&!x.checked)check()})}return;}$('#view').innerHTML=`<div class="quiz"><div class="quizmeta"><span>${session.mode==='exam'?'ЭКЗАМЕН':session.mode==='topic'?'ТЕСТ ПО РАЗДЕЛУ':'ТРЕНИРОВКА'} · ${session.index+1} / ${session.items.length}</span>${session.mode==='exam'?`<b id="timer" class="timer">${fmt(session.seconds)}</b>`:`<span>${esc(x.section)}</span>`}</div><div class="progress"><i style="width:${p}%"></i></div><div class="card"><div class="eyebrow">${multiple?'МНОЖЕСТВЕННЫЙ ВЫБОР':'ОДИН ПРАВИЛЬНЫЙ ОТВЕТ'}</div><h2>${esc(x.q)}</h2><div class="answers">${x.opts.map((o,i)=>`<label class="answer ${x.chosen.includes(o.key)?'selected':''} ${x.checked&&o.correct?'correct':''} ${x.checked&&x.chosen.includes(o.key)&&!o.correct?'incorrect':''}"><input type="${multiple?'checkbox':'radio'}" name="ans" value="${o.key}" ${x.chosen.includes(o.key)?'checked':''} ${x.checked?'disabled':''}><span>${esc(o.text)}</span></label>`).join('')}</div>${!x.checked?`<p class="hint">${multiple?'Можно выбрать несколько вариантов.':'Выбери один вариант. После выбора ответ проверится автоматически.'}</p>`:`<div class="feedback ${x.ok?'good':'bad'}"><b>${x.ok?'Верно! Отличная работа.':'Пока неверно.'}</b><br>${x.ok?'Ответ засчитан.':'Правильный ответ: '+x.opts.filter(o=>o.correct).map(o=>esc(o.text)).join('; ')}</div>`}<div class="quizactions">${session.index>0?'<button class="btn white" data-action="prev">← Назад</button>':'<button class="btn white" data-action="quit">Выйти</button>'}${!x.checked?(multiple?'<button class="btn" data-action="check">Проверить ответ</button>':''):`<button class="btn" data-action="next">${session.index===session.items.length-1?'Завершить':'Следующий вопрос →'}</button>`}</div></div></div>`;document.querySelectorAll('.answer input').forEach(inp=>inp.addEventListener('change',()=>{let x=session.items[session.index],key=+inp.value,multi=x.type==='multiple'||x.options.filter(o=>o.correct).length>1;if(multi){x.chosen=inp.checked?[...x.chosen,key]:x.chosen.filter(k=>k!==key)}else{x.chosen=[key]}if(!multi){check()}else{showQuestion()}}));}
+function check(){let x=session.items[session.index];if(x.type==='fill'){if(!String(x.fillValue||'').trim()){alert('Сначала введи ответ.');return}let val=normalizeFill(x.fillValue);x.ok=fillAnswers(x).some(a=>normalizeFill(a)===val)}else{if(!x.chosen.length){alert('Сначала выбери ответ.');return}let correct=x.opts.filter(o=>o.correct).map(o=>o.key).sort((a,b)=>a-b),chosen=[...x.chosen].sort((a,b)=>a-b);x.ok=correct.length===chosen.length&&correct.every((v,i)=>v===chosen[i])}x.checked=true;record(x,x.ok,x.chosen);if(x.ok)session.score++;showQuestion()}
 function finish(){if(!session||session.finished)return;session.finished=true;clearInterval(examTimer);let pct=Math.round(session.score/session.items.length*100);$('#view').innerHTML=`<div class="card result"><div class="eyebrow">РЕЗУЛЬТАТ</div><h1>${session.mode==='exam'?'Экзамен завершён':'Тренировка завершена'}</h1><strong>${session.score}/${session.items.length}</strong><p>${pct}% правильных ответов</p><p class="muted">${pct>=85?'Отличный результат!':pct>=65?'Хорошая работа. Повтори задания с ошибками.':'Есть темы, которые стоит повторить. Загляни в работу над ошибками.'}</p><button class="btn" data-action="restart">Пройти ещё раз</button> <button class="btn soft" data-page="stats">Мой прогресс</button></div>`}
 function action(a,id){if(a==='start-random')return start('practice',shuffle(questions).slice(0,20));if(a==='start-all')return start('practice',questions);if(a==='start-unseen')return start('practice',questions.filter(q=>!saved[q.id]?.attempts));if(a==='start-mistakes')return start('practice',questions.filter(q=>saved[q.id]?.wrong>0));if(a==='start-exam')return start('exam',shuffle(questions).slice(0,40));if(a==='topic'){let n=+id;return start('topic',questions.filter(q=>q.si===n))}if(a==='check')return check();if(a==='next'){if(session.index===session.items.length-1)return finish();session.index++;return showQuestion()}if(a==='prev'){session.index--;return showQuestion()}if(a==='quit'){if(confirm('Завершить текущую тренировку?'))render('home');return}if(a==='restart'){return render('home')}if(a==='reset-progress'){if(confirm('Точно удалить все сохранённые результаты?')){saved={};save();render('stats')}return}}
 $('#view').addEventListener('input',e=>{if(e.target.id==='search'||e.target.id==='filter')fillBank()});
