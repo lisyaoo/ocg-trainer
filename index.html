@@ -4238,27 +4238,33 @@ function normalizeLegacyQuestions(){
   for(const section of DATA) for(const q of section.questions){
     if(q.options && q.options.length) continue;
     const raw=String(q.q||'').trim();
-    const labelRe=/(?:^|\s)(?:✅\s*)?(?:[a-d]|\d{1,2})\s+/gi;
+    const labelRe=/(?:^|\\s)(?:✅\\s*)?(?:[a-d]|\\d{1,2})\\s+/gi;
     const matches=[...raw.matchAll(labelRe)];
     if(matches.length>=2){
       const first=matches[0].index;
-      q.q=raw.slice(0,first).trim().replace(/\s*\(множественный выбор\)\s*$/i,'');
+      q.q=raw.slice(0,first).trim().replace(/\\s*\\(множественный выбор\\)\\s*$/i,'');
       q.options=matches.map((m,i)=>{
         const start=m.index+m[0].length;
         const end=i+1<matches.length?matches[i+1].index:raw.length;
         return {text:raw.slice(start,end).trim(),correct:/✅/.test(m[0])};
       }).filter(o=>o.text);
     }else{
-      const chunks=raw.split(/\s*✅\s*/);
-      if(chunks.length>=3){
-        q.q=chunks.shift().trim();
-        q.options=chunks.map(s=>({text:s.trim(),correct:true}));
-      }else if(chunks.length===2){
-        q.q=chunks[0].trim();
-        q.options=[{text:chunks[1].trim(),correct:true}];
+      const binary=raw.match(/^(.*?)\\s*✅\\s*(Верно|Неверно)\\s+(Верно|Неверно)\\s*$/i);
+      if(binary){
+        q.q=binary[1].trim();
+        q.options=[{text:binary[2],correct:true},{text:binary[3],correct:false}];
       }else{
-        q.q='Выберите правильный ответ:';
-        q.options=[{text:raw,correct:true}];
+        const chunks=raw.split(/\\s*✅\\s*/);
+        if(chunks.length>=3){
+          q.q=chunks.shift().trim();
+          q.options=chunks.map(v=>({text:v.trim(),correct:true}));
+        }else if(chunks.length===2){
+          q.q=chunks[0].trim();
+          q.options=[{text:chunks[1].trim(),correct:true}];
+        }else{
+          q.q='Выберите правильный ответ:';
+          q.options=[{text:raw,correct:true}];
+        }
       }
     }
     q.type=q.options.filter(o=>o.correct).length>1?'multiple':'single';
